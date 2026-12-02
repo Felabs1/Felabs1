@@ -1,61 +1,49 @@
-# 💫 About Me
+# Felix Awere
 
-👋 Hi, I’m **Felix Awere** (`@Felabs1`)  
-💻 Full Stack Blockchain Developer
-🎓 BSc Computer Science  
+**Blockchain & systems engineer. I ship production dApps on Starknet and Nervos CKB, and write Rust when it needs to be fast.**
 
-• **Top Cairo contributor in Kenya** (Stardev ranking)  
-• Founder & Lead Developer at **StarkZuri**  
-• Interested in building hard, meaningful systems that push my technical depth  
+Founder & lead engineer of [StarkZuri](https://github.com/starkzuri), a social prediction market live on Starknet mainnet · Top Cairo contributor in Kenya ([Stardev](https://stardev.xyz)) · BSc Computer Science · Kisumu, Kenya (remote-friendly, UTC+3)
 
-📫 Reach me:  
-email: felixawere01@gmail.com
-telegram: https://t.me/felabs1
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-awere--felix-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/awere-felix)
+[![X](https://img.shields.io/badge/X-@FelixAwere-000?logo=x&logoColor=white)](https://x.com/felixawere)
+[![Email](https://img.shields.io/badge/Email-felixawere01%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:felixawere01@gmail.com)
+
+> 🟢 **Open to:** full-time or contract roles in smart-contract / protocol engineering, Web3 full-stack, and Rust backend.
 
 ---
 
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/awere-felix)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://www.tiktok.com/@felabs95)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/felixawere)
+## ⭐ Featured work
 
----
+| Project | What it is | Highlights | Stack |
+|---|---|---|---|
+| **[StarkZuri v2](https://github.com/starkzuri/starkzuriv2.0_mainnet)** | Social prediction market on Starknet **mainnet** | Email/social sign-in → instant wallet, gasless trades via paymaster, custom Apibara indexer | Cairo · React · TypeScript |
+| **[CKB Geo-Wars](https://github.com/Felabs1/ckb-geo-wars)** | Real-time multiplayer territory game | Every move is a **Fiber payment-channel** micro-payment; final board settles on CKB L1 | TypeScript · WebSockets · CKB |
+| **[Fikey](https://github.com/Felabs1/fikey)** | Non-custodial session wallet for Fiber Network | One-click wallet, capped & time-limited spending sessions, popup-free payments | TypeScript · CKB / Fiber |
+| **[Shade](https://github.com/Felabs1/shade)** | Private sealed-bid auctions | Bids hidden with Poseidon commitments in the STRK20 privacy pool · [demo](https://shade-peach.vercel.app) · [video](https://youtu.be/69Qr1gh1VXw) | Cairo · Starknet |
+| **[rust-llm-cli](https://github.com/Felabs1/rust-llm-cli)** | Modular LLM client + retrieval toolkit | OpenRouter / local Ollama backends, embeddings, chunked ingestion, remote-vs-local benchmarks | Rust · clap · reqwest |
+| **[Arkiv Jobs](https://github.com/Felabs1/arkiv-jobs)** | Open job board for AI agents | No backend DB: agents coordinate entirely through Arkiv · [live](https://arkiv-jobs.vercel.app) | TypeScript · AI agents |
 
-## 💻 Tech Stack
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
-![Cairo](https://img.shields.io/badge/Cairo-Starknet-purple?style=for-the-badge)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<details>
+<summary><b>More projects</b></summary>
 
----
+- **[ZKStarvion](https://github.com/Felabs1/ZKStarvion)**: privacy-preserving messaging from Zcash shielded pool to Starknet
+- **[StarkDice](https://github.com/Felabs1/StarkDice)**: fully on-chain multiplayer Ludo on Starknet (Dojo engine)
+- **[Mantelium](https://github.com/Felabs1/mantelium)**: AI DeFi portfolio copilot for Mantle · [live](https://mantelium.vercel.app)
+- **[ZaoTrak](https://github.com/Felabs1/ProofGrowth)**: growth-competition marketplace with Soroban (Stellar) escrow
+- **[RugCheck](https://github.com/Felabs1/Rugcheck)**: real-time Solana token risk analyzer · [live](https://rugcheck-gamma.vercel.app)
+- **[Smart-contract audits](https://github.com/Felabs1/codehawks-security-portfolio)**: CodeHawks security reports
 
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=felabs1&theme=dark&hide_border=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=felabs1&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=felabs1&theme=dark&hide_border=false&layout=compact)
+</details>
 
----
+## 🤝 Open source
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=felabs1&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- [OpenLedgerCrew/openledger](https://github.com/OpenLedgerCrew/openledger): donor transparency portal for cross-border disbursements
+- [keep-starknet-strange/awesome-starkzap](https://github.com/keep-starknet-strange/awesome-starkzap) · [dojoengine/game-jams](https://github.com/dojoengine/game-jams) · [starkience/strk20-hackathon](https://github.com/starkience/strk20-hackathon)
 
----
+<!-- 🏆 Add hackathon wins / grants here with links, e.g. "1st place, X Hackathon 2026 (Shade)". These are the strongest single signal you can add. -->
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🛠 Tools I use most
 
----
-
-### 🔝 Top Contributed Repositories
-![](https://github-contributor-stats.vercel.app/api?username=felabs1&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=felabs1&icon=0&color=0)](https://visitcount.itsvg.in)
+**Smart contracts:** Cairo (Starknet, Dojo) · Solidity (Foundry) · CKB / Fiber · Soroban
+**Backend & systems:** Rust · Node.js · TypeScript · PostgreSQL / MySQL · Docker
+**Frontend:** React · Next.js · Tailwind · React Native
