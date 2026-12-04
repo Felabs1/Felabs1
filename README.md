@@ -1,6 +1,6 @@
 # Felix Awere
 
-**Blockchain & systems engineer. I ship production dApps on Starknet and Nervos CKB, and write Rust when it needs to be fast.**
+**Blockchain & systems engineer. I ship production dApps on EVM, ZK and Nervos CKB, and write Rust when it needs to be fast.**
 
 Founder & lead engineer of [StarkZuri](https://github.com/starkzuri), a social prediction market live on Starknet mainnet · Top Cairo contributor in Kenya ([Stardev](https://stardev.xyz)) · BSc Computer Science · Kisumu, Kenya (remote-friendly, UTC+3)
 
